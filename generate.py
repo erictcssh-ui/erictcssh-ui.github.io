@@ -1256,6 +1256,10 @@ def main():
           <span class="gc-title">棘下肌 Infraspinatus</span>
           <span class="gc-desc">痛在肩膀前面，源頭在肩胛骨後面。對照天宗——古今按的是同一塊肌肉，但痛的方向，兩張地圖畫反了。</span>
         </a>
+        <a class="guide-card" href="atlas/levator-scapulae.html">
+          <span class="gc-title">提肩胛肌 Levator Scapulae</span>
+          <span class="gc-desc">落枕的人，你叫他看旁邊，他是整個身體轉過去。對照肩外俞——「引項急強，左右不顧」，八個字記下了頭往兩邊都轉不過去。</span>
+        </a>
       </div>
       <p class="section-note"><a href="atlas/index.html">進入系列 →</a></p>
       </div>
@@ -1489,6 +1493,7 @@ def main():
                    "atlas/sternocleidomastoid.html", "atlas/suboccipitals.html",
                    "atlas/upper-trapezius.html", "atlas/gluteus-maximus.html",
                    "atlas/masseter.html", "atlas/quadratus-lumborum.html", "atlas/iliopsoas.html", "atlas/infraspinatus.html",
+                   "atlas/levator-scapulae.html",
                    "conditions/index.html"] + [f"conditions/{g}" for g in CONDITION_PAGES]
     if SHICHU_LIVE:
         static_rels += ["shichu/index.html"] + [f"shichu/{c['slug']}.html" for c in SHICHU_COURSES]
@@ -1522,7 +1527,8 @@ def main():
                     "atlas/index.html", "atlas/gluteus-medius.html",
                     "atlas/sternocleidomastoid.html", "atlas/suboccipitals.html",
                     "atlas/upper-trapezius.html", "atlas/gluteus-maximus.html",
-                    "atlas/masseter.html", "atlas/quadratus-lumborum.html", "atlas/iliopsoas.html", "atlas/infraspinatus.html"] \
+                    "atlas/masseter.html", "atlas/quadratus-lumborum.html", "atlas/iliopsoas.html", "atlas/infraspinatus.html",
+                    "atlas/levator-scapulae.html"] \
         + [f"conditions/{g}" for g in CONDITION_PAGES]
     for name in static_names:
         fp = SITE / name
@@ -1541,7 +1547,8 @@ def main():
                  "atlas/index.html", "atlas/gluteus-medius.html",
                  "atlas/sternocleidomastoid.html", "atlas/suboccipitals.html",
                  "atlas/upper-trapezius.html", "atlas/gluteus-maximus.html",
-                 "atlas/masseter.html", "atlas/quadratus-lumborum.html", "atlas/iliopsoas.html", "atlas/infraspinatus.html"]:
+                 "atlas/masseter.html", "atlas/quadratus-lumborum.html", "atlas/iliopsoas.html", "atlas/infraspinatus.html",
+                 "atlas/levator-scapulae.html"]:
         fp = SITE / name
         if not fp.exists():
             continue

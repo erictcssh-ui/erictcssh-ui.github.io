@@ -1,7 +1,7 @@
 {
  "": {
-  "date": "2026-12-16",
-  "hash": "96dd74d9e653135e"
+  "date": "2026-12-30",
+  "hash": "56c2e42427b14e20"
  },
  "about.html": {
   "date": "2026-11-01",
@@ -24,12 +24,16 @@
   "hash": "24d579495fd727b1"
  },
  "atlas/index.html": {
-  "date": "2026-08-19",
-  "hash": "44f31efdceee8b06"
+  "date": "2026-12-30",
+  "hash": "0fa87f4761f54066"
  },
  "atlas/infraspinatus.html": {
   "date": "2026-09-13",
   "hash": "c00d8a3cb162d9b6"
+ },
+ "atlas/levator-scapulae.html": {
+  "date": "2026-12-30",
+  "hash": "0d8471980f5d148a"
  },
  "atlas/masseter.html": {
   "date": "2026-09-13",
@@ -48,8 +52,8 @@
   "hash": "1c21eb8129b5d105"
  },
  "atlas/upper-trapezius.html": {
-  "date": "2026-09-13",
-  "hash": "830c884be3dc18da"
+  "date": "2026-12-30",
+  "hash": "2571ca5b3917a7f7"
  },
  "clinic.html": {
   "date": "2026-09-13",
@@ -88,8 +92,8 @@
   "hash": "13520ed6386b6208"
  },
  "conditions/interscapular-pain.html": {
-  "date": "2026-09-13",
-  "hash": "1cf0bf6401a266f7"
+  "date": "2026-12-30",
+  "hash": "3f10261e2effed50"
  },
  "conditions/knee-pain.html": {
   "date": "2026-08-17",
@@ -112,8 +116,8 @@
   "hash": "3fecf719d66d80bf"
  },
  "conditions/neck-pain.html": {
-  "date": "2026-09-13",
-  "hash": "37fbc00926e76d5d"
+  "date": "2026-12-30",
+  "hash": "51e9f9440a82f2f5"
  },
  "conditions/piriformis-syndrome.html": {
   "date": "2026-08-17",
